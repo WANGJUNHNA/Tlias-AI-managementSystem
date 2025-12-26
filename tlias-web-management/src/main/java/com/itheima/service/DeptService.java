@@ -3,7 +3,7 @@ package com.itheima.service;
 import com.itheima.pojo.Dept;
 
 import java.util.List;
-
+//部门管理业务接口
 public interface DeptService {
     /*
     * 查询所有的部门数据

@@ -11,7 +11,7 @@ import org.springframework.http.MediaType;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
-//@Slf4j// 日志记录
+//@Slf4j  日志记录
 @RequestMapping("/depts") //优化代码，将公共的请求路径前缀统一抽取到类上
 @RestController
 public class DeptController {

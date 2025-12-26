@@ -7,6 +7,7 @@ import org.apache.ibatis.annotations.Select;
 import java.util.List;
 
 @Mapper//告诉SpringBoot这是一个Mapper类，核心作用是定义对数据库中dept表的查询操作，并利用 MyBatis 的注解特性，将 Java 方法与 SQL 语句直接绑定
+//增删改查
 public interface DeptMapper {
     /*
     * 查询所有的部门数据
